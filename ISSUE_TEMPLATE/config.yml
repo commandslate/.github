@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: mailto:support@commandslate.ai
+    about: Report a vulnerability privately, not in a public issue.
+  - name: Documentation
+    url: https://commandslate.ai/docs/
+    about: Guides and prerequisites.
