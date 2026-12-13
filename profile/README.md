@@ -18,7 +18,6 @@ parallel. Free, local-first, no extra AI bill.
 | Repository | What it is |
 | --- | --- |
 | [CommandSlate](https://github.com/techavate/CommandSlate) | The desktop app (Electron and React) and `cs-engine` (Rust) |
-| [CommandSlateWebsite](https://github.com/techavate/CommandSlateWebsite) | commandslate.ai, on Cloudflare Workers |
 | [CommandSlateAPI](https://github.com/techavate/CommandSlateAPI) | The API and Gatekeeper, on Cloudflare Workers and D1 |
 
 Questions or security reports: support@commandslate.ai
