@@ -2,7 +2,7 @@
 
 <img src="commandslate-mark.png" alt="CommandSlate" width="96" height="96">
 
-# CommandSlate Community
+# CommandSlate
 
 **We make [CommandSlate](https://commandslate.ai), the agent development environment.**
 
